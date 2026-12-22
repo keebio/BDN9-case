@@ -11,9 +11,13 @@ bdn9.ai
 -------
 The various layers in the file are for the switch plate, acrylic mid layer, etc, just turn on/off layers to get the desired result.
 
-Rev. 3 PCB
+Rev. 2-4 PCBs
 ----------
-The `rev2` files can be used with the [Rev. 3 PCB](https://keeb.io/products/bdn9-rev-3-pcb-3x3-9-key-macropad-rotary-encoder-and-rgb), as it has the same dimensions as the Rev. 2 PCB.
+The Rev. 2-4 PCBs all have the same dimensions, so the files in the `rev2-4` folder can be used with them.
+
+BDN9 LM
+-------
+For the low-profile version of the BDN9 (BDN9 LM), use the files in `lm-rev4`. 10mm screws will be needed.
 
 License
 -------
