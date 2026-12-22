@@ -17,7 +17,7 @@ The Rev. 2-4 PCBs all have the same dimensions, so the files in the `rev2-4` fol
 
 BDN9 LM
 -------
-For the low-profile version of the BDN9 (BDN9 LM), use the files in `lm-rev4`. 10mm screws will be needed.
+For the low-profile version of the BDN9 (BDN9 LM), use the files in `lm-version`. 10mm screws will be needed.
 
 License
 -------
